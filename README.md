@@ -210,7 +210,19 @@ Practicing consistently with Java and strengthening my algorithmic thinking.
 
 <br/><br/>
 
-<img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=anandprasad03&hide_border=true&background=0D1117&ring=A78BFA&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E" />
+
+<div align="center">
+
+## 🔥 CODING STREAK
+
+<img
+  width="90%"
+  src="https://streak-stats.demolab.com?user=Anandprasad03&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E"
+  alt="Anand Prasad GitHub contribution streak"
+/>
+
+</div>
+
 
 </div>
 

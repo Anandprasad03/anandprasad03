@@ -1,116 +1,258 @@
-## 
+ <div align="center">
 
-# Hi there! 👋
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,35:312e81,70:6d28d9,100:06b6d4&height=220&section=header&text=ANAND%20PRASAD&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=BUILDING%20THE%20FUTURE%20ONE%20COMMIT%20AT%20A%20TIME&descSize=12&descAlignY=58&animation=fadeIn" />
 
-I'm **Anand Prasad** — a passionate web developer and computer science student.🔧
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Java+%7C+Spring+Boot+%7C+MERN+Stack;300%2B+DSA+Problems+Solved;Building+Projects+That+Matter." alt="Typing animation" />
+</a>
 
-Tagline: Building fast, user-first web apps and AI-enabled tools to solve real-world problems. 🚀
+<br/>
 
-Currently working on: **AgroGuard** — an AI-powered smart farming platform (FastAPI + Groq AI + realtime dashboard).
+<a href="https://github.com/anandprasad03">
+<img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://anandprasad.vercel.app">
+<img src="https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=anandprasad03&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" />
 
-## 
+<br/><br/>
 
-## About Me
+`JAVA` &nbsp; `SPRING BOOT` &nbsp; `REACT` &nbsp; `NODE.JS` &nbsp; `POSTGRESQL`
 
-- Name: **Anand Prasad**
-- GitHub member since: **July 2025**
-- Role: Student / Full‑stack web developer (building responsive frontends and pragmatic backends)
-- Notable interests: Web apps, AI-assisted tooling for agriculture, performance-first UIs, clean architecture.
-
-I enjoy turning ideas into polished projects — from static UI clones and portfolios to full-stack apps with authentication, media streaming, and AI-driven features. If you'd like to collaborate or see the code behind my projects, check out the repos below or open an issue/PR. ✨
-
-## 🚀 Skills & Technologies
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=html" height="40" hspace="10" />
-  <img src="https://skillicons.dev/icons?i=css" height="40" hspace="10" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="40" hspace="10" />
-  <img src="https://skillicons.dev/icons?i=react" height="40" hspace="10" />
-  <img src="https://skillicons.dev/icons?i=vite" height="40" hspace="10" />
-  <img src="https://skillicons.dev/icons?i=nodejs" height="40" hspace="10" />
-  <img src="https://skillicons.dev/icons?i=express" height="40" hspace="10" />
-  <img src="https://skillicons.dev/icons?i=fastapi" height="40" hspace="10" />
-  <img src="https://skillicons.dev/icons?i=mongodb" height="40" hspace="10" />
-  <img src="https://skillicons.dev/icons?i=vercel" height="40" hspace="10" />
-  <img src="https://skillicons.dev/icons?i=netlify" height="40" hspace="10" />
-  <img src="https://skillicons.dev/icons?i=git" height="40" hspace="10" />
-  <img src="https://skillicons.dev/icons?i=github" height="40" hspace="10" />
 </div>
 
-## Top Projects
+---
 
-1. [AgroGuard](https://github.com/Anandprasad03/AgroGuard) 🌾
-   - AI-powered smart farming platform (FastAPI + Groq AI)
-   - Stars: 0 | Language: HTML | Forks: 0 | Open issues: 0
-   - Live: https://agroguard-pi.vercel.app/
-   - Notes: Multilingual support, real-time insights, interactive dashboard — my most feature-rich project so far.
+<div align="center">
 
-2. [Basic_Social_App](https://github.com/Anandprasad03/Basic_Social_App) 💬
-   - Full-stack social starter: React, Vite, Tailwind CSS, Node.js, Express, MongoDB
-   - Stars: 0 | Language: JavaScript | Forks: 0 | Open issues: 0
-   - Live: https://basic-social-app.vercel.app
-   - Notes: JWT authentication, post creation, user profiles — good foundation to expand social features.
+## ◈ &nbsp; THE DEVELOPER
 
-3. [AudioStream](https://github.com/Anandprasad03/AudioStream) 🎧
-   - Full-stack audio streaming platform (React + Node + MongoDB)
-   - Stars: 0 | Language: JavaScript | Forks: 0 | Open issues: 0
-   - Live: https://audio-stream-nine.vercel.app/
-   - Notes: Focus on seamless playback and content management for music & podcasts.
+</div>
 
-(For full list of repos, visit my GitHub: https://github.com/Anandprasad03)
+```yaml
+name: Anand Prasad
+location: India
+role: Full-Stack Developer
+currently_focusing:
+  - Java & Spring Boot
+  - Backend Engineering
+  - Data Structures & Algorithms
+  - Building scalable applications
 
+problem_solving: 300+ DSA problems
+mindset: Learn. Build. Improve. Repeat.
+```
 
-## 
+I'm passionate about engineering useful products, understanding how systems work, and continuously improving my problem-solving skills.
 
-## GitHub Stats 📊
+---
 
-- Public repos: **10**
-- Followers: **3**
-- Following: **2**
+<div align="center">
 
-Badges:
+# ⚡ FEATURED PROJECT
 
-![GitHub Repo Count](https://img.shields.io/badge/Public%20Repos-10-blue?style=flat)
-![Followers](https://img.shields.io/badge/Followers-3-green?style=flat)
+### 01 / BACKEND ENGINEERING
 
-Dynamic GitHub stats:
+</div>
 
-![Anand's GitHub stats](https://github-readme-stats.vercel.app/api?username=Anandprasad03&show_icons=true&theme=default)
+<div align="center">
 
-Top languages:
+<a href="https://github.com/Anandprasad03/leetcode-tracker">
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Anandprasad03&layout=compact)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,50:312e81,100:0891b2&height=100&section=header&text=LEETCODE%20TRACKER&fontSize=30&fontColor=ffffff&fontAlignY=50&animation=fadeIn" />
 
-## 
+</a>
 
-## Recent Activity 📝
+### Your coding journey. Organized.
 
-Here are my latest GitHub events (most recent first):
+A multi-user LeetCode progress tracking application built with Java and Spring Boot.
 
-1. CreateEvent — created branch `main` in repo `anandprasad03` (2026-03-17)
-2. PushEvent — pushed updates to **AgroGuard** (2026-03-15)
-3. PushEvent — pushed updates to **AgroGuard** (2026-03-14)
-4. PushEvent — pushed updates to **AgroGuard** (2026-03-14)
-5. PushEvent — pushed updates to **Basic_Social_App** (2026-03-12)
-6. PushEvent — pushed updates to **AudioStream** (2026-03-12)
-7. PushEvent — pushed updates to **AudioStream** (2026-03-12)
-8. PushEvent — pushed updates to **AudioStream** (2026-03-09)
+<br/>
 
-For full activity feed, visit: https://github.com/Anandprasad03
+<img src="https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/SPRING_BOOT-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+<img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/REST_API-0891B2?style=for-the-badge" />
 
+</div>
 
-## 
+**What makes it interesting?**
 
-## Latest Blog Posts ✍️
+- Multi-user architecture with individual user progress.
+- Secure authentication and protected API endpoints.
+- User-specific problem-solving records.
+- RESTful API design.
+- PostgreSQL database with Spring Data JPA.
+- Structured entity, repository, service and controller layers.
 
-I don't have a public blog linked on my GitHub profile at the moment. If you are looking for write-ups or project notes, check the project READMEs and live demos:
+<div align="center">
 
-- AgroGuard: https://agroguard-pi.vercel.app/
-- Basic_Social_App: https://basic-social-app.vercel.app
-- AudioStream: https://audio-stream-nine.vercel.app/
+<a href="https://github.com/Anandprasad03/leetcode-tracker">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-If you'd like me to publish articles or tutorials, let me know — happy to share the technical breakdowns of my projects! 📚
+</div>
 
-## Connect with Me
+---
 
-{}
+<div align="center">
+
+# 🚀 OTHER BUILDS
+
+*Ideas transformed into working software.*
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>02 / AgroGuard</h3>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:064e3b,100:10b981&height=8" />
+
+**AI-powered smart farming platform**
+
+An agricultural solution focused on reducing post-harvest losses through spoilage-risk prediction and AI-assisted crop planning.
+
+**Stack**
+
+`React` `Python` `FastAPI` `Gemini AI`
+
+<a href="https://github.com/Anandprasad03/AgroGuard">↗ Explore repository</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>03 / AudioStream</h3>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:4c1d95,100:9333ea&height=8" />
+
+**Full-stack audio streaming platform**
+
+A role-based platform for audio streaming, artist verification, and music content management.
+
+**Stack**
+
+`React` `Node.js` `Express` `MongoDB` `JWT`
+
+<a href="https://github.com/Anandprasad03/AudioStream">↗ Explore repository</a>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+<h3>04 / Personal Portfolio</h3>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:172554,100:3b82f6&height=8" />
+
+An interactive portfolio with animated backgrounds, smooth transitions and a showcase of my development journey.
+
+`React` `Vite` `Three.js` `Framer Motion`
+
+<a href="https://anandprasad.vercel.app">↗ Live website</a> · <a href="https://github.com/Anandprasad03/Portfolio">↗ Repository</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+# 🧰 TECH ARSENAL
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=java,cpp,js,python&theme=dark" />
+
+### Frontend
+
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,vite&theme=dark" />
+
+### Backend & Databases
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,spring,fastapi,mongodb,postgres,mysql&theme=dark" />
+
+### Developer Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel&theme=dark" />
+
+</div>
+
+---
+
+<div align="center">
+
+# 🧠 PROBLEM SOLVING
+
+<img src="https://img.shields.io/badge/300%2B-PROBLEMS_SOLVED-7C3AED?style=for-the-badge&logo=leetcode&logoColor=white" />
+
+<br/><br/>
+
+**Data Structures & Algorithms**
+
+Practicing consistently with Java and strengthening my algorithmic thinking.
+
+</div>
+
+---
+
+<div align="center">
+
+# 📊 GITHUB ANALYTICS
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=anandprasad03&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=C9D1D9&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anandprasad03&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" />
+
+<br/><br/>
+
+<img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=anandprasad03&hide_border=true&background=0D1117&ring=A78BFA&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E" />
+
+</div>
+
+---
+
+<div align="center">
+
+# 🐍 CONTRIBUTION MATRIX
+
+### Every square tells a story.
+
+<img width="100%" src="https://raw.githubusercontent.com/anandprasad03/anandprasad03/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" />
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=anandprasad03&bg_color=0d1117&color=a78bfa&line=06b6d4&point=ffffff&area=true&area_color=312e81&hide_border=true&radius=12" alt="GitHub contribution activity graph" />
+
+</div>
+
+---
+
+<div align="center">
+
+# ✦ WHAT'S NEXT?
+
+**Learning continuously. Building consistently.**
+
+I'm interested in collaborating on meaningful projects, exploring new technologies, and growing as a software engineer.
+
+<br/>
+
+<a href="https://github.com/anandprasad03">
+<img src="https://img.shields.io/badge/LET'S_CONNECT-7C3AED?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://anandprasad.vercel.app">
+<img src="https://img.shields.io/badge/VISIT_PORTFOLIO-0891B2?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,40:6d28d9,100:09090b&height=120&section=footer" />
+
+<sub>Designed with curiosity & built with code · Anand Prasad © 2026</sub>
+
+</div>

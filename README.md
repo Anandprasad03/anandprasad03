@@ -216,19 +216,19 @@ Practicing consistently with Java and strengthening my algorithmic thinking.
 
 ---
 
+
 <div align="center">
 
-# 🐍 CONTRIBUTION MATRIX
+<h2>🐍 CONTRIBUTION MATRIX</h2>
 
-### Every square tells a story.
-
-<img width="100%" src="https://raw.githubusercontent.com/anandprasad03/anandprasad03/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" />
-
-<br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=anandprasad03&bg_color=0d1117&color=a78bfa&line=06b6d4&point=ffffff&area=true&area_color=312e81&hide_border=true&radius=12" alt="GitHub contribution activity graph" />
+<img
+  width="100%"
+  src="https://raw.githubusercontent.com/Anandprasad03/anandprasad03/output/github-contribution-grid-snake-dark.svg"
+  alt="Animated GitHub contribution snake"
+/>
 
 </div>
+
 
 ---
 
